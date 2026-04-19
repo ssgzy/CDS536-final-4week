@@ -1,0 +1,29 @@
+{
+  "model": "deepseek-chat",
+  "eval_file": "D:\\CDS536\\4_19\\Data\\train.json",
+  "total": 2500,
+  "correct": 1402,
+  "skipped": 0,
+  "overall_accuracy": 0.5608,
+  "overall_accuracy_pct": "56.08%",
+  "breakdown_by_steps": {
+    "1-step": {
+      "total": 1522,
+      "correct": 852,
+      "accuracy": 0.5598,
+      "accuracy_pct": "55.98%"
+    },
+    "2-step": {
+      "total": 770,
+      "correct": 451,
+      "accuracy": 0.5857,
+      "accuracy_pct": "58.57%"
+    },
+    "3+-step": {
+      "total": 208,
+      "correct": 99,
+      "accuracy": 0.476,
+      "accuracy_pct": "47.60%"
+    }
+  }
+}
