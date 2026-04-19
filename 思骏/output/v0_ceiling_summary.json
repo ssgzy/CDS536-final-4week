@@ -1,0 +1,29 @@
+{
+  "model": "gpt-4o",
+  "eval_file": "D:/FinQa/train.json",
+  "total": 2500,
+  "correct": 568,
+  "skipped": 0,
+  "overall_accuracy": 0.2272,
+  "overall_accuracy_pct": "22.72%",
+  "breakdown_by_steps": {
+    "1-step": {
+      "total": 1522,
+      "correct": 419,
+      "accuracy": 0.2753,
+      "accuracy_pct": "27.53%"
+    },
+    "2-step": {
+      "total": 770,
+      "correct": 86,
+      "accuracy": 0.1117,
+      "accuracy_pct": "11.17%"
+    },
+    "3+-step": {
+      "total": 208,
+      "correct": 63,
+      "accuracy": 0.3029,
+      "accuracy_pct": "30.29%"
+    }
+  }
+}
